@@ -1,0 +1,50 @@
+SITE ALMA PREMIUM BRASIL — versão de apresentação (identidade visual v4)
+=========================================================================
+
+COMO ABRIR
+Dê dois cliques em index.html. O site abre no navegador, direto do computador.
+É preciso estar com internet para carregar as fontes (Cardo e Montserrat).
+
+PÁGINAS
+index.html .............. Home
+o-alma.html ............. História, manifesto, números, cidades, diretoria, símbolos
+encontros.html .......... Formatos, agenda, convite e arquivo com filtro por cidade
+encontro.html ........... Página de cada encontro (data, local, menu, vinhos, charutos,
+                          confirmação de presença, vídeo e fotos)
+viagens.html / viagem.html  Viagens do grupo
+galeria.html ............ Quem esteve conosco (clique para ampliar)
+patrocinadores.html ..... Por que patrocinar, formatos, marcas com link para o site, formulário
+vitrine.html ............ Barcos, carros, imóveis e joias, com filtro e botão "Tenho interesse"
+como-fazer-parte.html ... Indicação, Conselho Consultivo, convite e contato para indicados
+alma-solidaria.html ..... Alma Solidária
+alma-next.html .......... Alma Next
+contato.html ............ Imprensa e contato
+
+COMO INCLUIR ENCONTROS, VIAGENS, FOTOS E ITENS DA VITRINE
+Tudo fica num único arquivo: js/conteudo.js (abra com o Bloco de Notas).
+1. Copie um bloco entre { } e cole logo abaixo.
+2. Troque os textos entre aspas.
+3. Fotos: coloque o arquivo em assets/fotos/ e escreva o caminho,
+   por exemplo  foto: "assets/fotos/faena-01.jpg"
+4. Encontros com situacao: "proximo" aparecem na agenda;
+   com situacao: "realizado" aparecem no arquivo com fotos e vídeo.
+5. Salve e atualize o navegador.
+
+No site final (Webflow ou WordPress), esses mesmos campos viram um formulário
+simples para os colaboradores, sem mexer em arquivos.
+
+O QUE AINDA FALTA (aparece entre [colchetes] no site)
+- Datas, locais e marcas anfitriãs dos encontros
+- Fotos dos encontros com nome e cargo; retratos da diretoria
+- Destinos e fotos das viagens
+- Produtos da Vitrine
+- Números oficiais (sócios, empresas, negócios, famílias assistidas)
+- História detalhada, bios, textos da Alma Solidária e Alma Next
+- E-mail, WhatsApp, Instagram e LinkedIn oficiais
+- Confirmar o endereço do site de cada patrocinador
+- Mídia kit em PDF
+
+FORMULÁRIOS
+Nesta versão os formulários são demonstração: mostram a mensagem de
+confirmação, mas não enviam dados. No site final eles enviam para e-mail
+ou planilha.
